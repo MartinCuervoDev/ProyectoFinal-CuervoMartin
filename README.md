@@ -56,5 +56,3 @@ Aplicar los conceptos fundamentales de JavaScript vistos en el curso:
 Los productos se obtienen desde una API externa en formato JSON:
 
 https://api.npoint.io/30af99e4704adbc3915b?utm_source=chatgpt.com
-## 📁 Estructura del proyecto
-
