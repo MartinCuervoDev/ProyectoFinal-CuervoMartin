@@ -1,0 +1,77 @@
+[
+  {
+    "id": "b1",
+    "title": "El ruido y la furia",
+    "author": "William Faulkner",
+    "price": 14500
+  },
+  {
+    "id": "b2",
+    "title": "Crónica de una muerte anunciada",
+    "author": "G. García Márquez",
+    "price": 12000
+  },
+  {
+    "id": "b3",
+    "title": "Rayuela",
+    "author": "Julio Cortázar",
+    "price": 17800
+  },
+  {
+    "id": "b4",
+    "title": "1984",
+    "author": "George Orwell",
+    "price": 13500
+  },
+
+  {
+    "id": "b5",
+    "title": "El mundo y sus demonios",
+    "author": "Carl Sagan",
+    "price": 21000
+  },
+  {
+    "id": "b6",
+    "title": "Sapiens",
+    "author": "Yuval N. Harari",
+    "price": 24500
+  },
+  {
+    "id": "b7",
+    "title": "Meditaciones",
+    "author": "Marco Aurelio",
+    "price": 11000
+  },
+
+  {
+    "id": "b8",
+    "title": "Cuentos para aprender",
+    "author": "Varios",
+    "price": 9800
+  },
+  {
+    "id": "b9",
+    "title": "El principito",
+    "author": "A. de Saint-Exupéry",
+    "price": 10500
+  },
+
+  {
+    "id": "b10",
+    "title": "JavaScript: Guía práctica",
+    "author": "Equipo MC",
+    "price": 26000
+  },
+  {
+    "id": "b11",
+    "title": "HTML & CSS desde cero",
+    "author": "Equipo MC",
+    "price": 19000
+  },
+  {
+    "id": "b12",
+    "title": "Estructuras de datos",
+    "author": "Equipo MC",
+    "price": 27500
+  }
+]
